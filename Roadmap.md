@@ -8,7 +8,7 @@
 
 ## v1.1
 
-* Version initiale de picsou83 (https://github.com/picsou83)
+* Version modifiée de picsou83 (https://github.com/picsou83)
 
 ## v1.0
 
