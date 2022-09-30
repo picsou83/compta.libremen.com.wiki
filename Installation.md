@@ -1,5 +1,0 @@
-  * [Installation](https://github.com/picsou83/compta.libremen.com/wiki/Installation)
-    * [Linux => Installation Hub Docker](https://github.com/picsou83/compta.libremen.com/wiki/Linux_installation_Hub_Docker)
-    * [Linux => Installation Dockerfile](https://github.com/picsou83/compta.libremen.com/wiki/Linux_installation_Dockerfile)
-    * [Linux => Installation manuelle](https://github.com/picsou83/compta.libremen.com/wiki/Linux_installation_manuelle)
-    * [Windows => Installation via WSL](https://github.com/picsou83/compta.libremen.com/wiki/Windows_installation_WSL)
