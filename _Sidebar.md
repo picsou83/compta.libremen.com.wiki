@@ -8,6 +8,6 @@
     * [Tutorial mode](https://github.com/picsou83/compta.libremen.com/wiki/Home)
     * [Init mode](https://github.com/picsou83/compta.libremen.com/wiki/Home)
     * [Command line modifiers](https://github.com/picsou83/compta.libremen.com/wiki/Home)
-  * [Roadmap](https://github.com/picsou83/compta.libremen.com/wiki/Roadmap)
 * [Identifiants](https://github.com/picsou83/compta.libremen.com/wiki/identifiants)
 * [Screenshot](https://github.com/picsou83/compta.libremen.com/wiki/Screenshot)
+* [Roadmap](https://github.com/picsou83/compta.libremen.com/wiki/Roadmap)
