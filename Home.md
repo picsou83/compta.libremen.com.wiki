@@ -12,9 +12,8 @@ Bienvenue sur le wiki !
 
 ## 2. Configuration
 
-## 3. Tips
+ * [Identifiants](https://github.com/picsou83/compta.libremen.com/wiki/identifiants)
+ * [Screenshot](https://github.com/picsou83/compta.libremen.com/wiki/Screenshot)
+ * [Roadmap](https://github.com/picsou83/compta.libremen.com/wiki/Roadmap)
 
- * [[[Identifiants](https://github.com/picsou83/compta.libremen.com/wiki/identifiants)]]
- * [[[Screenshot](https://github.com/picsou83/compta.libremen.com/wiki/Screenshot)]]
 
-## 4. [Roadmap](https://github.com/picsou83/compta.libremen.com/wiki/Roadmap)
