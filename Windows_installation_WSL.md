@@ -1,10 +1,10 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## Windows => Installation via WSL
+# [Windows => Installation via WSL](https://github.com/picsou83/compta.libremen.com/wiki/Windows_installation_WSL)
 
 > L'image est compatible WSL 1 et WSL 2
 
-1) Installer WSL (Windows Subsystem for Linux)
+## 1. Installer WSL (Windows Subsystem for Linux)
 
 a. Ouvrer la fenêtre Fonctionnalités de Windows :
 ```
@@ -36,21 +36,21 @@ dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /nores
 
 d. Redemarrer le PC
 
+## 2. Télécharger l'image
 
-2)  Télécharger l'image
 [https://github.com/picsou83/compta.libremen.com/releases/download/compta/compta-libremen-WSL.tar.gz]
 
-3) Importer l'image
+## 3. Importer l'image
 ```
 wsl --import Compta C:\WSL c:\compta-libremen-WSL.tar.gz --version 1
 ```
 
-4) Se connecter sur l'image
+## 4. Se connecter sur l'image
 ```
 wsl -d Compta
 ```
 
-5) Démarrer les services
+## 5. Démarrer les services
 
 Lors du lancement du service apache une fenêtre demande l'autorisation d'ouvrir un port => répondre oui
 
@@ -64,6 +64,7 @@ service postgresql start
 service apache2 start
 ```
 
-6) Enjoys
+
+## 6. Enjoys
 
 * [http://localhost](http://localhost/)
