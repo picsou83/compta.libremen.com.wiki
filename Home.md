@@ -5,7 +5,3 @@
 | [Installation](installation)         |
 
 
-# Fonctionnement général
-compta.libremen.com est un outil d'enregistrement et de restitution d'écritures comptables.
-Son utilisation suppose que l'utilisateur possède les connaissances minimales d'un aide-comptable.
-Le menu principal contenant cette documentation est disponible à tout moment via clic sur l'icône de la balance.
