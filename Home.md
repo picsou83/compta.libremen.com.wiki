@@ -5,4 +5,4 @@ Welcome to the compta.libremen.com wiki!
 
 ## 1. [Installation](https://github.com/picsou83/compta.libremen.com/wiki/Installation)
 
- * [[Linux => Installation via le Hub Docker|Docker]]
+ * [[Linux => Installation via le Hub Docker|Linux_installation_Hub_Docker]]
