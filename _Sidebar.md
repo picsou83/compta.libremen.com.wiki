@@ -1,5 +1,8 @@
 * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
   * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+    * [Linux => Installation via le Hub Docker](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Linux => Installation via Dockerfile](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Linux => Installation manuelle](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
