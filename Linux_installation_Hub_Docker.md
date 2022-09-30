@@ -5,14 +5,43 @@
 ## 1. Installation de Docker
 
 Docker est maintenant disponible sur toutes les distributions récentes. Pour l’installer sur une distribution
-- à base de rpm
+### A. Avec une redhat
 ```
 yum install docker
 ```
-- à base de deb
+### B. Avec une debian 11
+
+Mettre à jour le cache des paquets
 ```
-apt-get update
-apt-get install docker.io
+sudo apt-get update
+```
+Installer les paquets 
+```
+sudo apt-get install apt-transport-https ca-certificates curl gnupg2 software-properties-common
+```
+Ajouter le dépôt officiel Docker
+```
+sudo curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+```
+Ajouter le dépôt Docker à la liste des sources de notre machine
+```
+sudo echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list
+```
+Mettre à jour le cache des paquets
+```
+sudo apt-get update
+```
+Installation des paquets Docker
+```
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
+Pour que Docker démarre automatiquement 
+```
+sudo systemctl enable docker
+```
+Docker est-il bien installé ?
+```
+sudo systemctl status docker
 ```
 
 ## 2. Pull de l’image
