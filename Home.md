@@ -5,3 +5,7 @@
 | [Installation](installation)         |
 
 
+Welcome to the GitBucket wiki!
+====
+
+## 1. Installation
