@@ -3,19 +3,13 @@
 Bienvenue sur le wiki !
 ====
 
-## 1. Installation
-
- * [[Linux => Installation via le Hub Docker|Linux_installation_Hub_Docker]]
- * [[Linux => Installation via Dockerfile|Linux_installation_Dockerfile]]
- * [[Linux => Installation manuelle|Linux_installation_manuelle]]
- * [[Windows => Installation via WSL|Windows_installation_WSL]]
-
-## 2. Configuration
-
-## 3. Divers
-
- * [Identifiants](https://github.com/picsou83/compta.libremen.com/wiki/identifiants)
- * [Screenshot](https://github.com/picsou83/compta.libremen.com/wiki/Screenshot)
- * [Roadmap](https://github.com/picsou83/compta.libremen.com/wiki/Roadmap)
-
-
+* [Home](https://github.com/picsou83/compta.libremen.com/wiki/Home)
+  * [Installation](https://github.com/picsou83/compta.libremen.com/wiki/Home)
+    * [Linux => Installation Hub Docker](https://github.com/picsou83/compta.libremen.com/wiki/Linux_installation_Hub_Docker)
+    * [Linux => Installation Dockerfile](https://github.com/picsou83/compta.libremen.com/wiki/Linux_installation_Dockerfile)
+    * [Linux => Installation manuelle](https://github.com/picsou83/compta.libremen.com/wiki/Linux_installation_manuelle)
+    * [Windows => Installation via WSL](https://github.com/picsou83/compta.libremen.com/wiki/Windows_installation_WSL)
+  * [Configuration](https://github.com/picsou83/compta.libremen.com/wiki/Home)
+* [Identifiants](https://github.com/picsou83/compta.libremen.com/wiki/identifiants)
+* [Screenshot](https://github.com/picsou83/compta.libremen.com/wiki/Screenshot)
+* [Roadmap](https://github.com/picsou83/compta.libremen.com/wiki/Roadmap)
