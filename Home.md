@@ -4,7 +4,7 @@ Bienvenue sur le wiki !
 ====
 
 * [Home](https://github.com/picsou83/compta.libremen.com/wiki/Home)
-  * [Installation](https://github.com/picsou83/compta.libremen.com/wiki/Installation)
+  * [Installation](https://github.com/picsou83/compta.libremen.com/wiki/Home)
     * [Linux => Installation Hub Docker](https://github.com/picsou83/compta.libremen.com/wiki/Linux_installation_Hub_Docker)
     * [Linux => Installation Dockerfile](https://github.com/picsou83/compta.libremen.com/wiki/Linux_installation_Dockerfile)
     * [Linux => Installation manuelle](https://github.com/picsou83/compta.libremen.com/wiki/Linux_installation_manuelle)
