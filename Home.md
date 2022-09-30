@@ -3,7 +3,7 @@
 Bienvenue sur le wiki !
 ====
 
-## 1. [Installation](https://github.com/picsou83/compta.libremen.com/wiki/Installation)
+## 1. Installation
 
  * [[Linux => Installation via le Hub Docker|Linux_installation_Hub_Docker]]
  * [[Linux => Installation via Dockerfile|Linux_installation_Dockerfile]]
