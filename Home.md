@@ -10,8 +10,11 @@ Bienvenue sur le wiki !
  * [[Linux => Installation manuelle|Linux_installation_manuelle]]
  * [[Windows => Installation via WSL|Windows_installation_WSL]]
 
-## 2. [Identifiants](https://github.com/picsou83/compta.libremen.com/wiki/identifiants)
+## 2. Configuration
 
-## 3. [Screenshot](https://github.com/picsou83/compta.libremen.com/wiki/Screenshot)
+## 3. Tips
+
+ * [[[Identifiants](https://github.com/picsou83/compta.libremen.com/wiki/identifiants)]]
+ * [[[Screenshot](https://github.com/picsou83/compta.libremen.com/wiki/Screenshot)]]
 
 ## 4. [Roadmap](https://github.com/picsou83/compta.libremen.com/wiki/Roadmap)
