@@ -10,7 +10,7 @@
 
 ## v1.1
 
-* Version modifiée de picsou83 (https://github.com/picsou83)
+* Version modifiée de picsou83 (https://github.com/picsou83/compta.libremen.com)
 
 ## v1.0
 
