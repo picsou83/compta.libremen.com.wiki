@@ -1,7 +1,5 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-# [Windows => Installation via WSL](https://github.com/picsou83/compta.libremen.com/wiki/Windows_installation_WSL)
-
 > L'image est compatible WSL 1 et WSL 2
 
 ## 1. Installer WSL (Windows Subsystem for Linux)
