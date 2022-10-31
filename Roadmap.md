@@ -1,6 +1,13 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.102 (current version)
+## v1.103 (current version)
+
+* Modification du module écritures récurrentes
+* Corrections W3C - Markup Validation Service
+* Ajout de la colonne "module" dans la table tblconfig_liste 
+* Ajout d'un module gestion de régle automatique sur les documents
+
+## v1.102 
 
 * bug parametres.pm ajout fichier sauvegarde
 
