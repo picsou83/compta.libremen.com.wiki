@@ -4,7 +4,7 @@
 
 Télécharger la dernière version du fichier [comptalibre-server.tar.gz](https://github.com/picsou83/compta.libremen.com/blob/main/comptalibre-server.tar.gz)
 
-Aller sous Paramètres => Sauvegarde & restauration => Ajouter un fichier
+Ajouter le fichier via Paramètres => Sauvegarde & restauration => Ajouter un fichier
 
 Sélectionner le fichier sous Sauvegarde & restauration appli => Sauvegardes disponibles => comptalibre-server.tar.gz
 
