@@ -19,9 +19,9 @@ Redemarrer la machine pour que les modifications puissent être prise en compte 
 Par sécurité aller sous Paramètres => Sauvegarde & restauration et lancer une sauvegarde de la base de donnée et de l'appli et télécharger les fichiers sur votre poste.
 
 ### B. Supprimer le conteneur : 
-...
+```
 docker stop comptalibremen && docker rm comptalibremen
-...
+```
 
 ### C. Mettre à jour l'image via Pull
 ```
