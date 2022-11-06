@@ -1,6 +1,12 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.103 (current version)
+## v1.104 (current version)
+
+* Correction bug sur le module écritures récurrentes
+* Suppression lettrage automatique sur Réglement Client et Réglement Fournisseur
+* Ajout de contenu dans la documentation (menu principal)
+
+## v1.103
 
 * Modification du module écritures récurrentes
 * Corrections W3C - Markup Validation Service
