@@ -7,8 +7,8 @@
 * Ajout colonne multi tbldocuments pour gestion multi-exercice
 * Ajout table tbljournal_type 
 * update Routines record_staging pour retourner _id_entry
-* Protection mauvaises références sur entry, documents et ndf
-
+* Redirection sur mauvaises références (entry, documents et ndf)
+* Correction BUG formulaire 2033A et 2033B
 
 ## v1.104 (current version)
 
