@@ -1,5 +1,15 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
+## v1.105 (current version)
+
+* Ajout module note de frais avec génération des écritures et impression pdf (table tblndf, tblndf_detail, tblndf_bareme, tblndf_frais)
+* Ajout module intérêts de compte courant d'associé (reste à coder la génération des écritures + impression pdf)
+* Ajout colonne multi tbldocuments pour gestion multi-exercice
+* Ajout table tbljournal_type 
+* update Routines record_staging pour retourner _id_entry
+* Protection mauvaises références sur entry, documents et ndf
+
+
 ## v1.104 (current version)
 
 * Correction bug sur le module écritures récurrentes
