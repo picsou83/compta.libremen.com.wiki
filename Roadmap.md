@@ -10,7 +10,7 @@
 * Redirection sur mauvaises références (entry, documents et ndf)
 * Correction BUG formulaire 2033A et 2033B
 
-## v1.104 (current version)
+## v1.104
 
 * Correction bug sur le module écritures récurrentes
 * Suppression lettrage automatique sur Réglement Client et Réglement Fournisseur
