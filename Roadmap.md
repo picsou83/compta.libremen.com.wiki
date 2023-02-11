@@ -7,8 +7,8 @@
 * Ajout dans menu Comptes => Reports la reconduction automatique des journaux et comptes
 * Correction BUG Journaux Check2
 * Ajout d’un module analyses des données comptables qui permet de détecter des anomalies comptables
-> Mauvaise référence de pièce dans le document 
-> Liste des écritures sans référence de pièce
+> * Mauvaise référence de pièce dans le document 
+> * Liste des écritures sans référence de pièce
 > * Contrôler les comptes de virements internes (58) qui doivent être soldés
 > * Contrôler les comptes d’attente (471 à 475) qui doivent être soldés
 > * Les comptes de résultats de l'exercice (120 et 129) doivent être soldés
