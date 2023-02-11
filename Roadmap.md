@@ -1,6 +1,28 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.105 (current version)
+## v1.106 (current version)
+
+* Ajout génération des écritures + impression pdf => module intérêts de compte courant d'associé
+* MAJ de la la doc concernant la clôture d’un exercice
+* Ajout dans menu Comptes => Reports la reconduction automatique des journaux et comptes
+* Correction BUG Journaux Check2
+* Ajout d’un module analyses des données comptables qui permet de détecter des anomalies comptables
+- Mauvaise référence de pièce dans le document
+- Liste des écritures sans référence de pièce
+- Contrôler les comptes de virements internes (58) qui doivent être soldés
+- Contrôler les comptes d’attente (471 à 475) qui doivent être soldés
+- Les comptes de résultats de l'exercice (120 et 129) doivent être soldés
+- Contrôler les écritures lettrées et non équilibrées
+- Présence en 6063 "petit équipement" d'écritures > 500 euros HT
+- Encaissement ou paiement en espèce supérieur à 1000€
+- La date d’écriture est antérieure à celle de la pièce (date du document)
+- La date de la pièce (date du document) n’appartient pas à l’exercice 2022
+- Écriture avec un compte de charge (6*) présentant un solde créditeur.
+- Écriture avec un compte de produit (7*) présentant un solde débiteur.
+- Écriture avec un compte d'associés (455*) présentant un solde débiteur.
+- compte bancaire (51*) présentant un solde créditeur.
+
+## v1.105
 
 * Ajout module note de frais avec génération des écritures et impression pdf (table tblndf, tblndf_detail, tblndf_bareme, tblndf_frais)
 * Ajout module intérêts de compte courant d'associé (reste à coder la génération des écritures + impression pdf)
