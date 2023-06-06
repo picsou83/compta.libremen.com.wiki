@@ -7,7 +7,10 @@
 ## 2. Creer et déployer une nouvelle VM
 
 ![Capture d’écran_2023-06-06_21-09-13](https://github.com/picsou83/compta.libremen.com/assets/34648108/7a850045-48d2-48ce-a3a9-cdd1e92bfbb6)
-
+```
 Sous Image and shape => Sélectionner CentOS 8 Stream
+```
 Sous Networking => Cocher Create new virtual cloud network et Create new public subnet
+```
 Sous Add SSH keys => Sauvegarder la private key
+```
