@@ -12,8 +12,10 @@ Sous Image and shape => Sélectionner CentOS 8 Stream
 
 Sous Networking => Cocher Create new virtual cloud network et Create new public subnet
 
-Sous Add SSH keys => Sauvegarder la private key
-
+Sous Add SSH keys => Sauvegarder la private key et changer la permission sur le fichier 
+```
+chmod 400 ssh-key-*
+```
 Une fois la machine créée noter l'adresse IP publique.
 
 ## 3. Autoriser l'accés par internet
