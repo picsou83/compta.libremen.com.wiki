@@ -37,7 +37,7 @@ ssh -i ssh-key-2023-06-06.key opc@141.145.X.X
 
 ### B. Installation de Docker
 ```
-yum install docker
+sudo yum install docker
 ```
 
 ### C. Lancement de l'image
