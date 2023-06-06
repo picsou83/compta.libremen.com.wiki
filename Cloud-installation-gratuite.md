@@ -36,7 +36,12 @@ ssh -i ssh-key-2023-06-06.key opc@141.145.X.X
 yum install docker
 ```
 
-## C. Lancement de l'image
+### C. Lancement de l'image
 ```
 sudo docker run -i --name comptalibremen -t -v rep_app:/var/www/html/Compta/ -v rep_bdd:/var/lib/postgresql/ -p 80:80 -d picsou83/compta-libremen-com:latest
 ```
+
+## 5. Enjoys
+
+* [http://141.145.X.X](http://141.145.X.X/)
+
