@@ -24,8 +24,19 @@ Cliquer sur add Ingress Rules
 
 ## 4. Configuration de la VM
 
+### A. Connection ssh
+
 Se connecter à la vm en utilisant la private key, l'adresse IP public et l'username opc
 ```
 ssh -i ssh-key-2023-06-06.key opc@141.145.X.X
 ```
 
+### B. Installation de Docker
+```
+yum install docker
+```
+
+## C. Lancement de l'image
+```
+sudo docker run -i --name comptalibremen -t -v rep_app:/var/www/html/Compta/ -v rep_bdd:/var/lib/postgresql/ -p 80:80 -d picsou83/compta-libremen-com:latest
+```
