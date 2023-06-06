@@ -3,3 +3,8 @@
 ## 1. Creer un compte  Oracle Cloud Infrastructure
 
 [https://signup.cloud.oracle.com/](https://signup.cloud.oracle.com/)
+
+## 1. Creer une VM
+
+![Capture d’écran_2023-06-06_21-09-13](https://github.com/picsou83/compta.libremen.com/assets/34648108/7a850045-48d2-48ce-a3a9-cdd1e92bfbb6)
+
