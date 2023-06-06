@@ -10,7 +10,9 @@
 ```
 Sous Image and shape => Sélectionner CentOS 8 Stream
 ```
+```
 Sous Networking => Cocher Create new virtual cloud network et Create new public subnet
+```
 ```
 Sous Add SSH keys => Sauvegarder la private key
 ```
