@@ -20,7 +20,7 @@ Une fois la machine créée noter l'adresse IP publique.
 
 ## 3. Autoriser l'accés par internet
 
-Cliquer sur le virtual cloud network (vnc-...) => Security Lists => Cliquer sur Default Security List for vcn-20230606-2112
+Cliquer sur le virtual cloud network (vnc-...) => Security Lists => Cliquer sur Default Security List for vcn-...
 
 Cliquer sur add Ingress Rules
 
