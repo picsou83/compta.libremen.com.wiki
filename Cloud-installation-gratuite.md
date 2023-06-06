@@ -14,6 +14,8 @@ Sous Networking => Cocher Create new virtual cloud network et Create new public 
 
 Sous Add SSH keys => Sauvegarder la private key
 
+Une fois la machine créée noter l'adresse IP publique.
+
 ## 3. Autoriser l'accés par internet
 
 Cliquer sur le virtual cloud network (vnc-...) => Security Lists => Cliquer sur Default Security List for vcn-20230606-2112
