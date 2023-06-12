@@ -2,24 +2,24 @@
 
 ## v1.107 
 
-* [Comptes] Ajout impression en format pdf pour la balance
-* [Intérêts CCA] Choix nombre de jour dans l'année (365,366 ou 360 jours)
-* [Intérêts CCA] Modification formule de calcul pour prendre en compte le dernier jour de l'exercice
-* [Notes frais] MAJ barèmes kilométriques 2023
-* [Notes frais] Correction BUG concernant la MAJ du Barème kilométrique
-* [Ecritures récurrentes] Ajout d'une sécurité pour date non conforme
-* [Ecritures récurrentes] Correction BUG changement documents
-* [Documents] Ajout d'une sécurité pour empécher un doublon sur le nom de fichier
-* [Bilan] Correction affichage Résultat de l'exercice
-* [Analyses] Ajout de la vérification de rupture dans la numérotation des écritures
+* Comptes => Ajout impression en format pdf pour la balance
+* Intérêts CCA => Choix nombre de jour dans l'année (365,366 ou 360 jours)
+* Intérêts CCA => Modification formule de calcul pour prendre en compte le dernier jour de l'exercice
+* Notes frais => MAJ barèmes kilométriques 2023
+* Notes frais => Correction BUG concernant la MAJ du Barème kilométrique
+* Ecritures récurrentes => Ajout d'une sécurité pour date non conforme
+* Ecritures récurrentes => Correction BUG changement documents
+* Documents => Ajout d'une sécurité pour empécher un doublon sur le nom de fichier
+* Bilan => Correction affichage Résultat de l'exercice
+* Analyses => Ajout de la vérification de rupture dans la numérotation des écritures
 
 ## v1.106 (current version)
 
-* [Intérêts CCA] Ajout génération des écritures + impression pdf
-* [Documentation] MAJ de la la doc concernant la clôture d’un exercice
-* [Comptes] Ajout dans menu Comptes => Reports la reconduction automatique des journaux et comptes
-* [Journal] Correction BUG Journaux Check2
-* [Analyses] Ajout d’un module analyses des données comptables qui permet de détecter des anomalies comptables
+* Intérêts CCA => Ajout génération des écritures + impression pdf
+* Documentation => MAJ de la la doc concernant la clôture d’un exercice
+* Comptes => Ajout dans menu Comptes => Reports la reconduction automatique des journaux et comptes
+* Journal => Correction BUG Journaux Check2
+* Analyses => Ajout d’un module analyses des données comptables qui permet de détecter des anomalies comptables
 > * Mauvaise référence de pièce dans le document 
 > * Liste des écritures sans référence de pièce
 > * Contrôler les comptes de virements internes (58) qui doivent être soldés
