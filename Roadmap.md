@@ -17,7 +17,7 @@
 
 * Intérêts CCA => Ajout génération des écritures + impression pdf
 * Documentation => MAJ de la la doc concernant la clôture d’un exercice
-* Comptes => Ajout depuis Comptes => Reports de la reconduction automatique des journaux et comptes
+* Comptes => Ajout de la reconduction automatique des journaux et comptes depuis Comptes => Reports 
 * Journal => Correction BUG Journaux Check2
 * Analyses => Ajout d’un module analyses des données comptables qui permet de détecter des anomalies comptables
 > * Mauvaise référence de pièce dans le document 
@@ -53,10 +53,11 @@
 
 ## v1.103
 
-* Modification du module écritures récurrentes
+* Ecritures récurrentes => Modification du module écritures récurrentes
+* Documents => Ajout d'un module gestion de régle automatique
 * Corrections W3C - Markup Validation Service
 * Ajout de la colonne "module" dans la table tblconfig_liste 
-* Ajout d'un module gestion de régle automatique sur les documents
+
 
 ## v1.102 
 
