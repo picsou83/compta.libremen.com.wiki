@@ -3,10 +3,11 @@
 ## v1.107 
 
 * Ajout impression pdf de la balance
-* Ajout dans le module intérêts CCA du champ nombre de jour dans l'année (365,366 ou 360 jours)
-* Modification dans le module intérêts de CCA de la formule de calcul pour prendre en compte le dernier jour de l'exercice
+* Ajout dans le module intérêts CCA => choix nombre de jour dans l'année (365,366 ou 360 jours)
+* Modification dans le module intérêts CCA de la formule de calcul pour prendre en compte le dernier jour de l'exercice
 * MAJ barèmes kilométriques 2023 pour les voitures et les deux-roues
 * Correction BUG concernant la MAJ du Barème kilométrique
+* Ajout d'une sécurité pour l'enregistrement des écritures récurrentes de l'exercice précédent avec date non conforme
 * Ajout d'une sécurité pour empécher un doublon sur le nom de fichier dans le module document
 * Correction affichage Résultat de l'exercice dans le Bilan, compte de résultat,formulaire 2033A et 2033B
 * Ajout dans le module analyses des données comptables la vérification de rupture dans la numérotation des écritures
