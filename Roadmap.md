@@ -2,7 +2,7 @@
 
 ## v1.107 
 
-* Comptes => Ajout impression en format pdf pour la balance
+* Comptes => Ajout impression en format pdf de la balance
 * Intérêts CCA => Choix nombre de jour dans l'année (365,366 ou 360 jours)
 * Intérêts CCA => Modification formule de calcul pour prendre en compte le dernier jour de l'exercice
 * Notes frais => MAJ barèmes kilométriques 2023
