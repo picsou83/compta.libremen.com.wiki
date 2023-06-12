@@ -17,7 +17,7 @@
 
 * Intérêts CCA => Ajout génération des écritures + impression pdf
 * Documentation => MAJ de la la doc concernant la clôture d’un exercice
-* Comptes => Ajout dans menu Comptes => Reports la reconduction automatique des journaux et comptes
+* Comptes => Ajout depuis Comptes => Reports de la reconduction automatique des journaux et comptes
 * Journal => Correction BUG Journaux Check2
 * Analyses => Ajout d’un module analyses des données comptables qui permet de détecter des anomalies comptables
 > * Mauvaise référence de pièce dans le document 
@@ -37,19 +37,19 @@
 
 ## v1.105
 
-* Ajout module note de frais avec génération des écritures et impression pdf (table tblndf, tblndf_detail, tblndf_bareme, tblndf_frais)
-* Ajout module intérêts de compte courant d'associé (reste à coder la génération des écritures + impression pdf)
-* Ajout colonne multi tbldocuments pour gestion multi-exercice
-* Ajout table tbljournal_type 
-* update Routines record_staging pour retourner _id_entry
-* Redirection sur mauvaises références (entry, documents et ndf)
-* Correction BUG formulaire 2033A et 2033B
+* Notes frais => Ajout du module Notes frais avec génération des écritures et impression pdf (table tblndf, tblndf_detail, tblndf_bareme, tblndf_frais)
+* Intérêts CCA => Ajout du module intérêts de compte courant d'associé (reste à coder la génération des écritures + impression pdf)
+* Documents => Ajout colonne multi tbldocuments pour gestion multi-exercice
+* Journal => Ajout table tbljournal_type 
+* Journal => update Routines record_staging pour retourner _id_entry
+* Journal => Redirection sur mauvaises références (entry, documents et ndf)
+* Bilan => Correction BUG formulaire 2033A et 2033B
 
 ## v1.104
 
-* Correction bug sur le module écritures récurrentes
-* Suppression lettrage automatique sur Réglement Client et Réglement Fournisseur
-* Ajout de contenu dans la documentation (menu principal)
+* Ecritures récurrentes => Correction bug
+* Menu => Suppression lettrage automatique sur Réglement Client et Réglement Fournisseur
+* Menu => Ajout de contenu dans la documentation (menu principal)
 
 ## v1.103
 
