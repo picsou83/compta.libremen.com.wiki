@@ -1,5 +1,15 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
+## v1.107 
+
+* Ajout impression pdf de la balance
+* Ajout dans le module intérêts de CCA le nombre  de jour dans l'année pour calculer les intéréts sur 365,366 ou 360 jours + modification de la formule de calcul pour prendre en compte le dernier jour de l'exercice
+* MAJ barèmes kilométriques 2023 pour les voitures et les deux-roues
+* Correction BUG concernant la MAJ du Barème kilométrique
+* Correction affichage Résultat de l'exercice dans le Bilan, compte de résultat,formulaire 2033A et 2033B
+* Ajout dans le module analyses des données comptables
+> * Vérification de rupture dans la numérotation des écritures
+
 ## v1.106 (current version)
 
 * Ajout génération des écritures + impression pdf => module intérêts de compte courant d'associé
