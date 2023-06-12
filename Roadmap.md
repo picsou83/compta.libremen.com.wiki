@@ -3,7 +3,7 @@
 ## v1.107 
 
 * Ajout impression pdf de la balance
-* Ajout dans le module intérêts de CCA le nombre  de jour dans l'année pour calculer les intéréts sur 365,366 ou 360 jours
+* Ajout dans le module intérêts CCA du champ nombre de jour dans l'année pour calculer les intéréts sur une base de 365,366 ou 360 jours
 * Modification dans le module intérêts de CCA de la formule de calcul pour prendre en compte le dernier jour de l'exercice
 * MAJ barèmes kilométriques 2023 pour les voitures et les deux-roues
 * Correction BUG concernant la MAJ du Barème kilométrique
