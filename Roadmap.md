@@ -7,6 +7,7 @@
 * Modification dans le module intérêts de CCA de la formule de calcul pour prendre en compte le dernier jour de l'exercice
 * MAJ barèmes kilométriques 2023 pour les voitures et les deux-roues
 * Correction BUG concernant la MAJ du Barème kilométrique
+* Ajout d'une sécurité pour empécher un doublon sur le nom de fichier dans le module document
 * Correction affichage Résultat de l'exercice dans le Bilan, compte de résultat,formulaire 2033A et 2033B
 * Ajout dans le module analyses des données comptables la vérification de rupture dans la numérotation des écritures
 
