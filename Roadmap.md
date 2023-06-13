@@ -1,6 +1,6 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.107 
+## v1.107 (current version)
 
 * Comptes => Ajout impression en format pdf de la balance
 * Intérêts CCA => Choix nombre de jour dans l'année (365,366 ou 360 jours)
