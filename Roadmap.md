@@ -1,5 +1,11 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
+## v1.108 
+
+* Comptes => Ajout impression en format PDF du Grand Livre V2
+* Comptes => Déplacement du raccourci Grand livre depuis le menu général vers le menu Comptes (Grand Livre V2)
+* OCR => Ajout d'un module de reconnaissance optique de caractères de fichier pdf (relevés pris en charge : Crédit Agricole)
+
 ## v1.107 (current version)
 
 * Comptes => Ajout impression en format pdf de la balance
@@ -13,7 +19,7 @@
 * Bilan => Correction affichage Résultat de l'exercice
 * Analyses => Ajout de la vérification de rupture dans la numérotation des écritures
 
-## v1.106 (current version)
+## v1.106
 
 * Intérêts CCA => Ajout génération des écritures + impression pdf
 * Documentation => MAJ de la la doc concernant la clôture d’un exercice
