@@ -4,6 +4,7 @@
 
 * Comptes => Ajout impression en format PDF du Grand Livre V2
 * Comptes => Déplacement du raccourci Grand livre depuis le menu général vers le menu Comptes (Grand Livre V2)
+* CSS => Modification btn pour réactivité
 * OCR => Ajout d'un module de reconnaissance optique de caractères de fichier pdf (relevés pris en charge : Crédit Agricole)
 
 ## v1.107 (current version)
