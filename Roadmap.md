@@ -7,8 +7,9 @@
 * CSS => Modification de btn pour une meilleure réactivité
 * Documents => Normalisation du code pour l'affichage de l'icône des documents.
 * OCR => Intégration d'un module de reconnaissance optique de caractères pour les fichiers PDF (relevés pris en charge : Crédit Agricole)
-* OCR => Ajout de l'extension pg_trgm dans PostgreSQL pour la recherche OCR.
+* OCR => Ajout de l'extension fuzzystrmatch dans PostgreSQL pour la recherche OCR.
 * OCR => Ajout sous Debian du paquet poppler-utils (pdftotext) pour la recherche OCR.
+* Analyses => Ajout de la vérification de rupture dans la numérotation des pièces(format XXAAAA-MM_DD)
 
 ## v1.107 (current version)
 
