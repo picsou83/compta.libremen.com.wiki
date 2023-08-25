@@ -6,6 +6,7 @@
 * Comptes => Déplacement du raccourci Grand livre depuis le menu général vers le menu Comptes (Grand Livre V2)
 * CSS => Modification de btn pour une meilleure réactivité
 * Documents => Normalisation du code pour l'affichage de l'icône des documents.
+* Documents => Modification du module pour autoriser l'upload de plusieurs fichiers.
 * OCR => Intégration d'un module de reconnaissance optique de caractères pour les fichiers PDF (relevés pris en charge : Crédit Agricole)
 * OCR => Ajout de l'extension fuzzystrmatch dans PostgreSQL pour la recherche OCR.
 * OCR => Ajout sous Debian du paquet poppler-utils (pdftotext) pour la recherche OCR.
