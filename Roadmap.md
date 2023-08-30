@@ -8,7 +8,7 @@
 * Documents => Normalisation du code pour l'affichage de l'icône des documents.
 * Documents => Modification du module pour autoriser l'upload de plusieurs fichiers.
 * OCR => Intégration d'un module de reconnaissance optique de caractères pour les fichiers PDF (relevés pris en charge : Crédit Agricole)
-* OCR => Ajout de l'extension fuzzystrmatch dans PostgreSQL pour la recherche OCR.
+* OCR => Ajout de l'extension fuzzystrmatch et unaccent dans PostgreSQL pour la recherche OCR.
 * OCR => Ajout sous Debian du paquet poppler-utils (pdftotext) pour la recherche OCR.
 * CSV => Ajout du module pour l'importation de relevé bancaire en CSV (relevés pris en charge : Paypal).
 * Analyses => Ajout de la vérification de rupture dans la numérotation des pièces(format XXAAAA-MM_DD)
