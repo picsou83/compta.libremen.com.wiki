@@ -12,6 +12,7 @@
 * OCR => Ajout sous Debian du paquet poppler-utils (pdftotext) pour la recherche OCR.
 * CSV => Ajout du module pour l'importation de relevé bancaire en CSV (relevés pris en charge : Paypal).
 * Analyses => Ajout de la vérification de rupture dans la numérotation des pièces(format XXAAAA-MM_DD)
+* Logs => Ajout d'un bouton afficher plus
 
 ## v1.107 (current version)
 
