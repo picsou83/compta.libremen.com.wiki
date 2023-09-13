@@ -14,7 +14,7 @@
 * Analyses => Ajout de la vérification de rupture dans la numérotation des pièces(format XXAAAA-MM_DD)
 * Logs => Ajout d'un bouton "Afficher plus"
 * Menu => Ajout du champ "Année fiscale" dans le module de recherche
-* Menu => Refonte du code de tous les modules pour optimisations et amélioration via JavaScript
+* Menu => Refonte du code de tous les modules pour optimisations et amélioration
 * Perl => Ajout du module bdd.pm pour les interactions avec la base de données
 * Perl => Ajout du module util.pm pour les fonctions utilitaires et les formulaires partagés
 
