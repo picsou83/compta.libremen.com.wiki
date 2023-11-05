@@ -14,8 +14,8 @@
 
 ![Capture d’écran_2023-11-05_21-02-08](https://github.com/picsou83/compta.libremen.com/assets/34648108/2bc85359-af78-4f5f-afb0-f36eb4b44fa0)
 
+# Export PDF Grand Livre
 ![Capture d’écran_2023-11-05_21-02-21](https://github.com/picsou83/compta.libremen.com/assets/34648108/fd935c66-4a90-49d9-8623-083760816a4d)
 
-
-
+# Export PDF Balance
 ![Capture d’écran_2023-11-05_21-02-47](https://github.com/picsou83/compta.libremen.com/assets/34648108/a6f5052e-b267-47d6-9786-f5c11854eb43)
