@@ -16,9 +16,10 @@
 # Bilan
 ![Capture d’écran_2023-11-05_21-03-33](https://github.com/picsou83/compta.libremen.com/assets/34648108/eadc116d-fd87-4dd1-851f-c319b6751f43)
 
-
+# Grand Livre
 ![Capture d’écran_2023-11-05_21-02-34](https://github.com/picsou83/compta.libremen.com/assets/34648108/f97ab7f2-9b28-4df6-8dd1-e0a83a5d33ed)
 
+# Modification d'une écriture
 ![Capture d’écran_2023-11-05_21-01-39](https://github.com/picsou83/compta.libremen.com/assets/34648108/adb9bfc3-5ed4-40f9-8eee-90f50254cd4c)
 
 ![Capture d’écran_2023-11-05_21-02-08](https://github.com/picsou83/compta.libremen.com/assets/34648108/2bc85359-af78-4f5f-afb0-f36eb4b44fa0)
