@@ -42,7 +42,7 @@ sudo yum install docker
 
 ### C. Lancement de l'image
 ```
-sudo docker run -i --name comptalibremen -t -v rep_app:/var/www/html/Compta/ -v rep_bdd:/var/lib/postgresql/ -p 80:80 -d --restart "unless-stopped" picsou83/compta-libremen-com:lates
+sudo docker run -i --name comptalibremen -t -v rep_app:/var/www/html/Compta/ -v rep_bdd:/var/lib/postgresql/ -p 80:80 -d --restart "unless-stopped" picsou83/compta-libremen-com:latest
 ```
 
 ## 5. Enjoys
