@@ -1,8 +1,9 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.108 
+## v1.108 (current version)
 
 * Comptes => Ajout impression en format PDF du Grand Livre V2
+* Comptes => Modification du module Grand Livre V1 (historique résumé + détaillé + impression position de compte)
 * Comptes => Déplacement du raccourci Grand livre depuis le menu général vers le menu Comptes (Grand Livre V2)
 * CSS => Modification de btn pour une meilleure réactivité
 * Documents => Normalisation du code pour l'affichage de l'icône des documents.
@@ -12,15 +13,16 @@
 * OCR => Ajout sous Debian du paquet poppler-utils (pdftotext) pour la recherche OCR.
 * CSV => Ajout du module pour l'importation de relevé bancaire en CSV (relevés pris en charge : Paypal).
 * Analyses => Ajout de la vérification de rupture dans la numérotation des pièces(format XXAAAA-MM_DD)
-* Menu => Ajout du champ "Année fiscale" dans le module de recherche, ainsi qu'un bouton pour dupliquer l'écriture.
+* Menu => Refonte du module de recherche, ainsi qu'un bouton pour dupliquer et supprimer l'écriture.
+* Menu => Ajout module Saisie rapide
 * Menu => Refonte du code de toutes les fonctions du module pour optimisations et amélioration
+* Menu => Documentation => MAJ de la la doc
 * Perl => Ajout du module bdd.pm pour les interactions avec la base de données
 * Perl => Ajout du module util.pm pour les fonctions utilitaires et les formulaires partagés
 * Paramètres => Utilisateurs => Ajout d'informations lors de l'activation du mode dump
 * Paramètres => Logs => Ajout d'un bouton "Afficher plus"
 
-
-## v1.107 (current version)
+## v1.107
 
 * Comptes => Ajout impression en format pdf de la balance
 * Intérêts CCA => Choix nombre de jour dans l'année (365,366 ou 360 jours)
