@@ -21,6 +21,7 @@
 * Perl => Ajout du module util.pm pour les fonctions utilitaires et les formulaires partagés
 * Paramètres => Utilisateurs => Ajout d'informations lors de l'activation du mode dump
 * Paramètres => Logs => Ajout d'un bouton "Afficher plus"
+* Dockerfile et scripts : upgrade du code pour actualiser les fichiers de l'application suite à une mise à jour de l'image Docker.
 
 ## v1.107
 
