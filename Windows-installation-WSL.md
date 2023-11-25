@@ -37,7 +37,7 @@ d. Redemarrer le PC
 
 ## 2. Télécharger l'image
 
-[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.105/compta-libremen-WSL.tar.gz)
+[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.108/compta-libremen-WSL.tar.gz)
 
 ## 3. Importer l'image
 ```
