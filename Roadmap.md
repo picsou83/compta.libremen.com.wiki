@@ -1,5 +1,9 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
+## v1.109 
+
+* Gestion immobilière => Intégration d'un module de gestion immobilière comprenant la gestion des baux, la gestion des logements et la génération des quittances.
+
 ## v1.108 (current version)
 
 * Comptes => Ajout impression en format PDF du Grand Livre V2
