@@ -5,6 +5,7 @@
 * Gestion immobilière => Intégration d'un module de gestion immobilière comprenant la gestion des baux, la gestion des logements et la génération des quittances.
 * Notes frais => Correction de l'appel de la fonction findTotal pour le calcul du montant lors de l'ajout d'un nouveau frais kilométrique.
 * Notes frais => Ajout de la liste des précédents libellés de frais.
+* CSS => Modification du style de tous les menus et du style d'affichage des lignes
 * Bilan => Modification de la formule de calcul du capital social.
 
 ## v1.108 (current version)
