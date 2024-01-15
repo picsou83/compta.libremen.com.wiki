@@ -5,8 +5,10 @@
 * Gestion immobilière => Intégration d'un module de gestion immobilière comprenant la gestion des baux, la gestion des logements et la génération des quittances.
 * Notes frais => Correction de l'appel de la fonction findTotal pour le calcul du montant lors de l'ajout d'un nouveau frais kilométrique.
 * Notes frais => Ajout de la liste des précédents libellés de frais.
-* CSS => Modification du style de tous les menus et du style d'affichage des lignes
+* CSS => Modification du style de tous les menus et du style d'affichage des lignes (li)
 * Bilan => Modification de la formule de calcul du capital social.
+* Démarrage => Utilisation de supervisord pour lancer les services au démarrage de la machine et modification en conséquence du start.sh
+* Dockerfile et scripts : ajout du fichier supervisord.conf
 
 ## v1.108 (current version)
 
