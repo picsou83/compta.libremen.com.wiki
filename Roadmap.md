@@ -2,11 +2,23 @@
 
 ## v1.109 
 
-* Gestion immobilière => Intégration d'un module de gestion immobilière comprenant la gestion des baux, la gestion des logements et la génération des quittances.
+* Bilan => Ajout d'un module d'options pour gérer les formules de calcul des formulaires.
+> * Modification des formules de calcul des formulaires (alignées sur celles du logiciel de comptabilité Oxygène).
+> * Ajout de la table tblbilan
+> * Ajout de la table tblbilan_detail
+* Documents => Ajout de la gestion des tags.
+> * Ajout de la table tbldocuments_tags
+> * Modification des fonctions de filtrage
+* Gestion immobilière => Intégration d'un module de gestion immobilière (gestion des baux, logements,génération quittances). 
+> * Ajout de la colonne "immobilier" dans la table compta_client pour gérer l'activation du module
+> * Ajout de la table tblimmobilier pour la gestion des baux
+> * Ajout de la table tblimmobilier_logement pour la gestion des logements
+> * Ajout de la table tblimmobilier_locataire pour la gestion des locataires
+> * Update Routines delete_account_data pour prise en compte des nouvelles tables
+* CSS => Modification du style de tous les menus et du style d'affichage des lignes (li)
 * Notes frais => Correction de l'appel de la fonction findTotal pour le calcul du montant lors de l'ajout d'un nouveau frais kilométrique.
 * Notes frais => Ajout de la liste des précédents libellés de frais.
-* CSS => Modification du style de tous les menus et du style d'affichage des lignes (li)
-* Bilan => Modification de la formule de calcul du capital social.
+* Paramètres => Fiche sociétés => Ajout de la colonne "courriel" dans la table compta_client
 * Démarrage => Utilisation de supervisord pour lancer les services au démarrage de la machine et modification en conséquence du start.sh
 * Dockerfile et scripts : ajout du fichier supervisord.conf
 
