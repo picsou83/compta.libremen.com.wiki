@@ -14,6 +14,7 @@
 > * Ajout de la table tblimmobilier pour la gestion des baux
 > * Ajout de la table tblimmobilier_logement pour la gestion des logements
 > * Ajout de la table tblimmobilier_locataire pour la gestion des locataires
+> * Ajout du fichier perl gestionimmobiliere.pm
 > * Update Routines delete_account_data pour prise en compte des nouvelles tables
 * CSS => Modification du style de tous les menus et du style d'affichage des lignes (li)
 * Notes frais => Correction de l'appel de la fonction findTotal pour le calcul du montant lors de l'ajout d'un nouveau frais kilométrique.
