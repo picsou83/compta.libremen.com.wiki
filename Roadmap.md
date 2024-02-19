@@ -9,7 +9,7 @@
 * Documents => Ajout de la gestion des tags.
 > * Ajout de la table tbldocuments_tags
 > * Modification des fonctions de filtrage
-* Gestion immobilière => Intégration d'un module de gestion immobilière (gestion des baux, logements,génération quittances). 
+* Gestion immobilière => Intégration d'un module de gestion immobilière comprenant la gestion des baux, la gestion des logements et la génération des quittances.
 > * Ajout de la colonne "immobilier" dans la table compta_client pour gérer l'activation du module
 > * Ajout de la table tblimmobilier pour la gestion des baux
 > * Ajout de la table tblimmobilier_logement pour la gestion des logements
