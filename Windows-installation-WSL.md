@@ -51,26 +51,33 @@ wsl -d Compta
 
 ## 5. Démarrer les services
 
-Lors du lancement du service apache une fenêtre demande l'autorisation d'ouvrir un port => répondre oui
+Lors du lancement du service Apache, une fenêtre peut s’afficher demandant l’autorisation d’ouvrir un port. Dans ce cas, veuillez répondre par l’affirmative.
 
+Suivez les étapes ci-dessous pour démarrer les services :
+
+Ouvrez un terminal.
+Passez en mode superutilisateur avec la commande suivante :
 ```
 sudo su -
 ```
-lancer create.sh et start.sh qui se trouve à la racine /
+
+Accédez à la racine du système de fichiers avec la commande suivante :
 ```
 cd /
 ```
+
+Lancez le script create.sh qui se trouve à la racine :
 ```
  /create.sh
 ```
-lancer start.sh à la racine
+
+Lancez ensuite le script start.sh qui se trouve également à la racine :
 ```
  /start.sh
 ```
+Enfin, démarrez les services PostgreSQL et Apache2 avec les commandes suivantes :
 ```
 service postgresql start
-```
-```
 service apache2 start
 ```
 
@@ -81,31 +88,26 @@ service apache2 start
 
 ## 7. Mise à jour
 
-S'il ya une nouvelle image WSL de disponible ça veut dire que de nouveau paquet linux sont à installer.
+Si une nouvelle image WSL est disponible, cela signifie que de nouveaux paquets Linux sont à installer.
 
-### A. Installer que les nouveau paquets manquants
+### A. Installer uniquement les nouveaux paquets manquants
 
-Pour la version 1.06 :
+Pour la version 1.08, installez les paquets suivants :
 ```
 apt-get install -q -y libpdf-api2-perl
-```
-```
 apt-get install -q -y poppler-utils
 ```
 
-### B. Ou supprimer la machine Compta et installer la nouvelle image WSL contenant les nouveaux paquets 
+### B. Ou supprimer la machine Compta et installer la nouvelle image WSL contenant les nouveaux paquets
 
-Attention avec ce dernier choix il faut obligatoirement sauvegarder la Base de Données ainsi que l'application (comportant les documents) et télécharger les fichiers sur votre poste car nous allons supprimer la machine au complet avant de la recréer dans sa dernière version.
+Attention : Avec cette option, il est impératif de sauvegarder la base de données ainsi que l’application (qui comprend les documents) et de télécharger les fichiers sur votre poste. Nous allons supprimer la machine complète avant de la recréer dans sa dernière version.
 
 #### 1) Lancer la sauvegarde
 
-```
-http://localhost/base/parametres?sauvegarde
-```
+* [http://localhost/base/parametres?sauvegarde](http://localhost/base/parametres?sauvegarde)
 
 #### 2) Télécarger la dernière version disponible
 
--  :
 [Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.108/compta-libremen-WSL.tar.gz)
 
 #### 3) Supprimer l'image Compta
@@ -119,31 +121,19 @@ wsl --import Compta C:\WSL c:\compta-libremen-WSL.tar.gz --version 1
 ```
 #### 5) Démarrer les services
 
-Lors du lancement du service apache une fenêtre demande l'autorisation d'ouvrir un port => répondre oui
+Exécutez les commandes suivantes pour démarrer les services :
 
 ```
 sudo su -
-```
-lancer create.sh et start.sh qui se trouve à la racine /
-```
 cd /
-```
-```
- /create.sh
-```
-lancer start.sh à la racine
-```
- /start.sh
-```
-```
+./create.sh
+./start.sh
 service postgresql start
-```
-```
 service apache2 start
 ```
 
-#### 6) Restaurer la base de donnée et l'application (et laisser cocher la case Ne pas écraser les fichiers existants plus récents ou de même date)
-
+#### 6) Restaurer la base de données et l’application
+Accédez à l’URL suivante pour restaurer la base de données et l’application. Assurez-vous de laisser cocher la case “Ne pas écraser les fichiers existants plus récents ou de même date”.
 ```
 http://localhost/base/parametres?sauvegarde
 ```
