@@ -53,28 +53,14 @@ wsl -d Compta
 
 Lors du lancement du service Apache, une fenêtre peut s’afficher demandant l’autorisation d’ouvrir un port. Dans ce cas, veuillez répondre par l’affirmative.
 
-Suivez les étapes ci-dessous pour démarrer les services :
-
-Ouvrez un terminal.
-Passez en mode superutilisateur avec la commande suivante :
+Pour déployer la nouvelle version, vous pouvez suivre les étapes ci-dessous qui décompresseront les fichiers nécessaires et modifieront les droits appropriés :
 ```
 sudo su -
-```
-
-Accédez à la racine du système de fichiers avec la commande suivante :
-```
 cd /
-```
-
-Lancez le script create.sh qui se trouve à la racine :
-```
- /create.sh
-```
-
-Lancez ensuite le script start.sh qui se trouve également à la racine :
-```
+./create.sh
  /start.sh
 ```
+
 Enfin, démarrez les services PostgreSQL et Apache2 avec les commandes suivantes :
 ```
 service postgresql start
@@ -106,7 +92,7 @@ Attention : Avec cette option, il est impératif de sauvegarder la base de donn�
 
 * [http://localhost/base/parametres?sauvegarde](http://localhost/base/parametres?sauvegarde)
 
-#### 2) Télécarger la dernière version disponible
+#### 2) Télécharger la dernière version disponible
 
 [Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.108/compta-libremen-WSL.tar.gz)
 
@@ -121,13 +107,16 @@ wsl --import Compta C:\WSL c:\compta-libremen-WSL.tar.gz --version 1
 ```
 #### 5) Démarrer les services
 
-Exécutez les commandes suivantes pour démarrer les services :
-
+Pour déployer la nouvelle version, vous pouvez suivre les étapes ci-dessous qui décompresseront les fichiers nécessaires et modifieront les droits appropriés :
 ```
 sudo su -
 cd /
 ./create.sh
-./start.sh
+ /start.sh
+```
+
+Enfin, démarrez les services PostgreSQL et Apache2 avec les commandes suivantes :
+```
 service postgresql start
 service apache2 start
 ```
