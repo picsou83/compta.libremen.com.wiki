@@ -98,7 +98,7 @@ Attention : Avec cette option, il est imp√©ratif de sauvegarder la base de donn√
 
 #### 3) Supprimer l'image Compta
 ```
-wsl -unregister compta
+wsl --unregister compta
 ```
 
 #### 4) Importer la nouvelle image
