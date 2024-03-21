@@ -22,6 +22,7 @@
 * Paramètres => Fiche sociétés => Ajout de la colonne "courriel" dans la table compta_client
 * Démarrage => Utilisation de supervisord pour lancer les services au démarrage de la machine et modification en conséquence du start.sh
 * Dockerfile et scripts : ajout du fichier supervisord.conf
+* WSL : ajout du fichier wsl.conf pour lancer automatiquement les services 
 
 ## v1.108 (current version)
 
