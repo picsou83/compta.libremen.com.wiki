@@ -1,6 +1,6 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.109 
+## v1.109 (current version)
 
 * Bilan => Ajout d'un module d'options pour gérer les formules de calcul des formulaires.
 > * Modification des formules de calcul des formulaires (alignées sur celles du logiciel de comptabilité Oxygène).
@@ -24,7 +24,7 @@
 * Dockerfile et scripts : ajout du fichier supervisord.conf
 * WSL : ajout du fichier wsl.conf pour lancer automatiquement les services 
 
-## v1.108 (current version)
+## v1.108 
 
 * Comptes => Ajout impression en format PDF du Grand Livre V2
 * Comptes => Modification du module Grand Livre V1 (historique résumé + détaillé + impression position de compte)
