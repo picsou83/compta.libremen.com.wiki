@@ -37,7 +37,7 @@ d. Redemarrer le PC
 
 ## 2. Télécharger l'image
 
-[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.108/compta-libremen-WSL.tar.gz)
+[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.109/compta-libremen-WSL.tar.gz)
 
 ## 3. Importer l'image
 ```
@@ -94,7 +94,7 @@ Attention : Avec cette option, il est impératif de sauvegarder la base de donn�
 
 #### 2) Télécharger la dernière version disponible
 
-[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.108/compta-libremen-WSL.tar.gz)
+[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.109/compta-libremen-WSL.tar.gz)
 
 #### 3) Supprimer l'image Compta
 ```
