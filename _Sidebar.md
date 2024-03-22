@@ -5,7 +5,7 @@
     * [Linux => Installation Dockerfile](https://github.com/picsou83/compta.libremen.com/wiki/Linux-installation-Dockerfile)
     * [Linux => Installation manuelle](https://github.com/picsou83/compta.libremen.com/wiki/Linux-installation-manuelle)
     * [Windows => Installation via WSL](https://github.com/picsou83/compta.libremen.com/wiki/Windows-installation-WSL)
-  * [Mise à jour](https://github.com/picsou83/compta.libremen.com/wiki/Mise-à-jour)
+  * [Mise à jour](https://github.com/picsou83/compta.libremen.com/wiki/Home)
     * [Linux => Maj image Docker](https://github.com/picsou83/compta.libremen.com/wiki/Linux-Maj-Docker)
     * [Linux => Maj manuelle ](https://github.com/picsou83/compta.libremen.com/wiki/Linux-Maj-manuelle)
     * [Windows => Maj image WSL](https://github.com/picsou83/compta.libremen.com/wiki/Windows-Maj-WSL)
