@@ -15,7 +15,7 @@ Nous allons supprimer la machine Compta et installer la nouvelle image WSL conte
 
 ## 3) Supprimer l'image Compta
 ```
-wsl -unregister compta
+wsl --unregister compta
 ```
 
 ## 4) Importer la nouvelle image
