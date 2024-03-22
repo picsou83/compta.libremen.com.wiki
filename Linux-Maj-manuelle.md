@@ -1,5 +1,9 @@
 # Mise à jour manuelle (image Docker)
 
+## IMPORTANT. Sauvegarde
+
+Par sécurité aller sous Paramètres => Sauvegarde & restauration et lancer une sauvegarde de la base de donnée et de l'appli et télécharger les fichiers sur votre poste.
+
 ## A. Se connecter au conteneur
 
 Faire un `docker ps -a` pour récupérer l'ID du conteneur
