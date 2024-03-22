@@ -1,20 +1,20 @@
 # Mise à jour via nouvelle image docker
 
-## A. Sauvegarde
+## !! IMPORTANT SAUVEGARDE !!
 
-Par sécurité aller sous Paramètres => Sauvegarde & restauration et lancer une sauvegarde de la base de donnée et de l'appli et télécharger les fichiers sur votre poste.
+Par mesure de sécurité, accéder à Paramètres => Sauvegarde & restauration et lancer une sauvegarde de la base de données et de l'application, puis télécharger les fichiers sur votre poste.
 
-## B. Supprimer le conteneur : 
+## A. Supprimer le conteneur : 
 ```
 docker stop comptalibremen && docker rm comptalibremen
 ```
 
-## C. Mettre à jour l'image via Pull
+## B. Mettre à jour l'image via Pull
 ```
 docker pull picsou83/compta-libremen-com:latest
 ```
 
-## D. Lancement de l'image
+## C. Lancement de l'image
 ```
 sudo docker run -i --name comptalibremen -t -v rep_app:/var/www/html/Compta/ -v rep_bdd:/var/lib/postgresql/ -d picsou83/compta-libremen-com:latest
 ```
