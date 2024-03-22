@@ -1,8 +1,20 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## 1. Mise à jour via le logiciel
+## 1. Mise à jour via le logiciel (Docker et Windows WSL)
 
-Télécharger la dernière version du fichier [comptalibre-server.tar.gz](https://github.com/picsou83/compta.libremen.com/blob/main/comptalibre-server.tar.gz)
+### A. Installer les nouveaux paquets manquants
+
+A partir de la version 1.08, installez les paquets suivants :
+```
+apt-get install -q -y libpdf-api2-perl poppler-utils
+```
+
+A partir de la version 1.09, installez les paquets suivants :
+```
+apt-get install -q -y cpanminus libemail-sender-perl libemail-simple-perl
+```
+
+### B. Télécharger la dernière version du fichier [comptalibre-server.tar.gz](https://github.com/picsou83/compta.libremen.com/blob/main/comptalibre-server.tar.gz)
 
 Ajouter le fichier via Paramètres => Sauvegarde & restauration => Ajouter un fichier
 
@@ -11,6 +23,14 @@ Sélectionner le fichier Paramètres => Sauvegarde & restauration => Sauvegarde 
 Cliquer sur Restaurer
 
 Redemarrer la machine pour que les modifications puissent être prise en compte (redemarrage apache)
+
+```
+docker stop comptalibremen && docker start comptalibremen
+```
+ou pour Windows :
+```
+wsl --shutdown
+```
 
 ## 2. Mise à jour via docker
 
@@ -36,21 +56,13 @@ Avec :
 - comptalibremen : nom du Docker voulu
 - rep_app et rep_bdd : répertoire où les données sont mises sur l’hôte (par défaut /var/lib/docker/volumes/)
 
-## 7. Mise à jour pour Windows et WSL
+## 3. Mise à jour pour Windows et WSL
 
 Si une nouvelle image WSL est disponible, cela signifie que de nouveaux paquets Linux sont à installer.
 
-### A. Installer uniquement les nouveaux paquets manquants
+### A. supprimer la machine Compta et installer la nouvelle image WSL contenant les nouveaux paquets
 
-Pour la version 1.08, installez les paquets suivants :
-```
-apt-get install -q -y libpdf-api2-perl
-apt-get install -q -y poppler-utils
-```
-
-### B. Ou supprimer la machine Compta et installer la nouvelle image WSL contenant les nouveaux paquets
-
-Attention : Avec cette option, il est impératif de sauvegarder la base de données ainsi que l’application (qui comprend les documents) et de télécharger les fichiers sur votre poste. Nous allons supprimer la machine complète avant de la recréer dans sa dernière version.
+Attention : il est impératif de sauvegarder la base de données ainsi que l’application (qui comprend les documents) et de télécharger les fichiers sur votre poste. Nous allons supprimer la machine complète avant de la recréer dans sa dernière version.
 
 #### 1) Lancer la sauvegarde
 
@@ -58,7 +70,7 @@ Attention : Avec cette option, il est impératif de sauvegarder la base de donn�
 
 #### 2) Télécharger la dernière version disponible
 
-[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.108/compta-libremen-WSL.tar.gz)
+[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.109/compta-libremen-WSL.tar.gz)
 
 #### 3) Supprimer l'image Compta
 ```
