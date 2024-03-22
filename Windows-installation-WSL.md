@@ -51,40 +51,85 @@ wsl -d Compta
 
 ## 5. Démarrer les services
 
-Lors du lancement du service Apache, une fenêtre peut s’afficher demandant l’autorisation d’ouvrir un port. Dans ce cas, veuillez répondre par l’affirmative.
+Les services devraient se lancer automatiquement dans les 20 secondes dès que vous vous connectez sur l'image.
 
-Pour déployer la nouvelle version, vous pouvez suivre les étapes ci-dessous qui décompresseront les fichiers nécessaires et modifieront les droits appropriés :
+Le cas échéant :
 ```
 sudo su -
 cd /
 ./create.sh
  /start.sh
-```
-
-Enfin, démarrez les services PostgreSQL et Apache2 avec les commandes suivantes :
-```
 service postgresql start
 service apache2 start
 ```
-
 
 ## 6. Enjoys
 
 * [http://localhost](http://localhost/)
 
-## 7. Mise à jour
+## 7. Mise à jour manuelle
+
+### A. Se connecter sur l'image
+```
+wsl -d Compta
+```
+
+### B. Installer les nouveaux paquets manquants
+
+A partir de la version 1.08, installer les paquets suivants :
+```
+sudo su -
+apt-get install -q -y libpdf-api2-perl poppler-utils
+```
+
+A partir de la version 1.09, installer les paquets suivants :
+```
+sudo su -
+apt-get install -q -y cpanminus libemail-sender-perl libemail-simple-perl
+```
+
+### C. Télécharger la dernière version du fichier [comptalibre-server.tar.gz](https://github.com/picsou83/compta.libremen.com/blob/main/comptalibre-server.tar.gz)
+
+Ajouter le fichier depuis l'application via Paramètres => Sauvegarde & restauration => Ajouter un fichier
+
+Sélectionner le fichier Paramètres => Sauvegarde & restauration => Sauvegarde & restauration appli => Sauvegardes disponibles => comptalibre-server.tar.gz
+
+Cliquer sur Restaurer
+
+### D. Redemarrer la machine pour que les modifications puissent être prise en compte (redemarrage apache)
+
+```
+wsl --shutdown
+```
+
+### E. Se connecter sur l'image
+
+```
+wsl -d Compta
+```
+
+### F. Démarrer les services
+
+Les services devraient se lancer automatiquement dans les 20 secondes dès que vous vous connectez sur l'image.
+
+Le cas échéant :
+```
+sudo su -
+cd /
+./create.sh
+ /start.sh
+service postgresql start
+service apache2 start
+```
+
+### G. Enjoys
+
+* [http://localhost](http://localhost/)
+
+## 8. Mise à jour via nouvelle image WSL
 
 Si une nouvelle image WSL est disponible, cela signifie que de nouveaux paquets Linux sont à installer.
-
-### A. Installer uniquement les nouveaux paquets manquants
-
-Pour la version 1.08, installez les paquets suivants :
-```
-apt-get install -q -y libpdf-api2-perl
-apt-get install -q -y poppler-utils
-```
-
-### B. Ou supprimer la machine Compta et installer la nouvelle image WSL contenant les nouveaux paquets
+Nous allons supprimer la machine Compta et installer la nouvelle image WSL contenant les nouveaux paquets
 
 Attention : Avec cette option, il est impératif de sauvegarder la base de données ainsi que l’application (qui comprend les documents) et de télécharger les fichiers sur votre poste. Nous allons supprimer la machine complète avant de la recréer dans sa dernière version.
 
@@ -107,22 +152,20 @@ wsl --import Compta C:\WSL c:\compta-libremen-WSL.tar.gz --version 1
 ```
 #### 5) Démarrer les services
 
-Pour déployer la nouvelle version, vous pouvez suivre les étapes ci-dessous qui décompresseront les fichiers nécessaires et modifieront les droits appropriés :
+Les services devraient se lancer automatiquement dans les 20 secondes dès que vous vous connectez sur l'image.
+
+Le cas échéant :
 ```
 sudo su -
 cd /
 ./create.sh
  /start.sh
-```
-
-Enfin, démarrez les services PostgreSQL et Apache2 avec les commandes suivantes :
-```
 service postgresql start
 service apache2 start
 ```
 
 #### 6) Restaurer la base de données et l’application
-Accédez à l’URL suivante pour restaurer la base de données et l’application. Assurez-vous de laisser cocher la case “Ne pas écraser les fichiers existants plus récents ou de même date”.
+Accédez à l’application pour restaurer la base de données et l’application. Assurez-vous de laisser cocher la case “Ne pas écraser les fichiers existants plus récents ou de même date”.
 ```
 http://localhost/base/parametres?sauvegarde
 ```
