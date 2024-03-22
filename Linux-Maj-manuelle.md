@@ -1,8 +1,8 @@
 # Mise à jour manuelle (image Docker)
 
-## IMPORTANT. Sauvegarde
+## !! IMPORTANT SAUVEGARDE !!
 
-Par sécurité aller sous Paramètres => Sauvegarde & restauration et lancer une sauvegarde de la base de donnée et de l'appli et télécharger les fichiers sur votre poste.
+Par mesure de sécurité, accéder à Paramètres => Sauvegarde & restauration et lancer une sauvegarde de la base de données et de l'application, puis télécharger les fichiers sur votre poste.
 
 ## A. Se connecter au conteneur
 
