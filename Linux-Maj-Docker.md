@@ -1,4 +1,4 @@
-# Mise à jour via docker
+# Mise à jour via nouvelle image docker
 
 ## A. Sauvegarde
 
