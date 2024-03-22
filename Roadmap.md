@@ -21,8 +21,9 @@
 * Notes frais => Ajout de la liste des précédents libellés de frais.
 * Paramètres => Fiche sociétés => Ajout de la colonne "courriel" dans la table compta_client
 * Démarrage => Utilisation de supervisord pour lancer les services au démarrage de la machine et modification en conséquence du start.sh
-* Dockerfile et scripts : ajout du fichier supervisord.conf
-* WSL : ajout du fichier wsl.conf pour lancer automatiquement les services 
+* Dockerfile et scripts => ajout du fichier supervisord.conf
+* WSL => ajout du fichier wsl.conf pour lancer automatiquement les services 
+* EMAIL => Ajout sous Debian des paquets libemail-sender-perl libemail-simple-per Net::OAuth2::Profile::WebServer Email::Sender::Transport::SMTP::TLS pour l'envoi de Mail.
 
 ## v1.108 
 
