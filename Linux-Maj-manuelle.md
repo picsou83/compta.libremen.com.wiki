@@ -1,4 +1,4 @@
-# Mise à jour via le logiciel (image Docker)
+# Mise à jour manuelle (image Docker)
 
 ## A. Se connecter au conteneur
 
