@@ -1,5 +1,10 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
+## v1.110
+* Comptes => Correction orthographique sur l'export PDF du Grand Livre V2
+* Paramètres => Email => Ajout du menu de gestion des paramètres SMTP
+
+
 ## v1.109 (current version)
 
 * Bilan => Ajout d'un module d'options pour gérer les formules de calcul des formulaires.
