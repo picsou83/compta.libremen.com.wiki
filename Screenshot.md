@@ -1,17 +1,17 @@
 # Menu Principal
-![Capture d’écran_2023-11-05_20-58-44](https://github.com/picsou83/compta.libremen.com/assets/34648108/267fd638-815f-4019-94c2-ca8a9872e8ff)
+![Capture d’écran_2024-04-27_18-39-23](https://github.com/picsou83/compta.libremen.com/assets/34648108/4d046537-b85f-4cd7-b88e-9e7474d3607a)
 
 # Menu Principal => Saisie Rapide d'écritures comptables
-![Capture d’écran_2023-11-05_20-59-04](https://github.com/picsou83/compta.libremen.com/assets/34648108/2581f293-0f00-4a89-8ba5-5c07028150e8)
+![Capture d’écran_2024-04-27_18-40-34](https://github.com/picsou83/compta.libremen.com/assets/34648108/a91ab3f1-777c-45dc-996d-99775fa045ed)
 
 # Journaux
-![Capture d’écran_2023-11-05_21-00-58](https://github.com/picsou83/compta.libremen.com/assets/34648108/969ccaf0-b859-4278-9aa8-9307266f5a57)
+![Capture d’écran_2024-04-27_18-41-08](https://github.com/picsou83/compta.libremen.com/assets/34648108/9c384ff0-6bbf-442f-83b6-6060b7ff3f55)
 
 # Gestion des comptes
-![Capture d’écran_2023-11-05_21-03-09](https://github.com/picsou83/compta.libremen.com/assets/34648108/3a1bb4fb-fb00-43f6-83ff-de3bdc75dd57)
+![Capture d’écran_2024-04-27_18-41-36](https://github.com/picsou83/compta.libremen.com/assets/34648108/641b9295-fdff-40b7-a19f-7f4d02f7f70e)
 
 # Modification d'une écriture
-![Capture d’écran_2023-11-05_21-01-39](https://github.com/picsou83/compta.libremen.com/assets/34648108/adb9bfc3-5ed4-40f9-8eee-90f50254cd4c)
+![Capture d’écran_2024-04-27_18-42-06](https://github.com/picsou83/compta.libremen.com/assets/34648108/b51532bc-4817-4ea0-bf96-3f688091f328)
 
 # Grand Livre
 ![Capture d’écran_2023-11-05_21-02-34](https://github.com/picsou83/compta.libremen.com/assets/34648108/f97ab7f2-9b28-4df6-8dd1-e0a83a5d33ed)
