@@ -3,7 +3,7 @@
 ## v1.110
 * Comptes => Correction orthographique sur l'export PDF du Grand Livre V2
 * Paramètres => Email => Ajout du menu de gestion des paramètres SMTP
-
+* Perl => Ajout d'une sécurité pour générer un token_id unique.
 
 ## v1.109 (current version)
 
