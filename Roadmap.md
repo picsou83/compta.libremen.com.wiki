@@ -3,7 +3,10 @@
 ## v1.110
 * Comptes => Correction orthographique sur l'export PDF du Grand Livre V2
 * Paramètres => Email => Ajout du menu de gestion des paramètres SMTP
-* Perl => Ajout d'une sécurité pour générer un token_id unique.
+* Perl => Ajout d'une sécurité pour générer un token_id unique (Bug aléatoire lors de la modification d'une écriture).
+* Bilan => Modification de module "Vérification de rupture dans la numérotation des pièces"
+* Documents =>  Modification du module de renommage d'un document par rapport à son numéro de pièce.
+* Gestion immobilière => Correction bug lors de la modification d'un locataire.
 
 ## v1.109 (current version)
 
