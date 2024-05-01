@@ -7,6 +7,7 @@
 * Bilan => Modification de module "Vérification de rupture dans la numérotation des pièces"
 * Documents =>  Modification du module de renommage d'un document par rapport à son numéro de pièce.
 * Gestion immobilière => Correction bug lors de la modification d'un locataire.
+* Javascript => Ajout de la surbrillance de n'importe quelle ligne via clic droit de la souris
 
 ## v1.109 (current version)
 
