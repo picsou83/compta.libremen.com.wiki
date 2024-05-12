@@ -12,7 +12,7 @@
 * Gestion immobilière => Correction bug lors de la modification d'un locataire.
 * Javascript => Ajout de la surbrillance de n'importe quelle ligne via clic droit de la souris sur le module Journaux
 * Documentation => MAJ de la la doc concernant les déclarations
-* EMAIL => Ajout du paquet swaks sous Debian pour l'envoi de courrier électronique.
+* EMAIL => Ajout du paquet swaks sous Debian pour l'envoi de courrier électronique (et suppression de cpanminus, libemail-sender-perl, libemail-simple-perl, Net::OAuth2::Profile::WebServer, Email::Sender::Transport::SMTP::TLS).
 
 ## v1.109 (current version)
 
