@@ -2,7 +2,7 @@
 
 ## v1.110
 * Comptes => Correction orthographique sur l'export PDF du Grand Livre V2
-* Paramètres => Email => Ajout du menu de gestion des paramètres SMTP
+* Paramètres => Email => Ajout de la configuration des paramètres SMTP.
 > * Ajout de la table tblsmtp
 * Entry => Ajout d'une sécurité pour générer un token_id unique afin de corriger un bug aléatoire lors de la modification d'une entrée.
 * Entry => Nettoyage de la table tbljournal_staging lors d'un changement d'exercice.
@@ -12,6 +12,7 @@
 * Gestion immobilière => Correction bug lors de la modification d'un locataire.
 * Javascript => Ajout de la surbrillance de n'importe quelle ligne via clic droit de la souris sur le module Journaux
 * Documentation => MAJ de la la doc concernant les déclarations
+* EMAIL => Ajout du paquet swaks sous Debian pour l'envoi de courrier électronique.
 
 ## v1.109 (current version)
 
