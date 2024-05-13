@@ -1,6 +1,11 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.110
+
+## v1.111
+* Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture.
+
+
+## v1.110 (current version)
 * Comptes => Correction orthographique sur l'export PDF du Grand Livre V2
 * Paramètres => Email => Ajout de la configuration des paramètres SMTP.
 > * Ajout de la table tblsmtp
@@ -14,7 +19,7 @@
 * Documentation => MAJ de la la doc concernant les déclarations
 * EMAIL => Ajout du paquet swaks sous Debian pour l'envoi de courrier électronique (et suppression de cpanminus, libemail-sender-perl, libemail-simple-perl, Net::OAuth2::Profile::WebServer, Email::Sender::Transport::SMTP::TLS).
 
-## v1.109 (current version)
+## v1.109
 
 * Bilan => Ajout d'un module d'options pour gérer les formules de calcul des formulaires.
 > * Modification des formules de calcul des formulaires (alignées sur celles du logiciel de comptabilité Oxygène).
