@@ -3,7 +3,7 @@
 
 ## v1.111
 * Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture.
-
+* Documents => Affichage de la catégorie du document au lieu de 'Tous les documents' et ajout des boutons suivant/précédent pour visualiser rapidement les documents de la catégorie.
 
 ## v1.110 (current version)
 * Comptes => Correction orthographique sur l'export PDF du Grand Livre V2
