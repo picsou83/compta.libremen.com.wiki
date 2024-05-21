@@ -4,6 +4,7 @@
 ## v1.111
 * Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour les écritures récurrentes.
 * Documents => Affichage de la catégorie du document au lieu de 'Tous les documents' et ajout des boutons suivant/précédent pour visualiser rapidement les documents de la catégorie.
+* Notes frais => Correction d'une erreur lors de la génération d'une note de frais quand un document de dépense est manquant.
 
 ## v1.110 (current version)
 * Comptes => Correction orthographique sur l'export PDF du Grand Livre V2
