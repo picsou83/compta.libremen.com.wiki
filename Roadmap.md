@@ -2,7 +2,7 @@
 
 
 ## v1.111
-* Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour les écritures récurrentes.
+* Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour filtre sur les écritures récurrentes.
 * Documents => Affichage de la catégorie du document au lieu de 'Tous les documents' et ajout des boutons suivant/précédent pour visualiser rapidement les documents de la catégorie.
 * Documents => Correction de l'affichage des totaux pour prendre en compte les chiffres après la virgule. [(issues/14)](https://github.com/picsou83/compta.libremen.com/issues/14)
 * Notes frais => Correction d'une erreur lors de la génération d'une note de frais quand un document de dépense est manquant. [(issues/13)](https://github.com/picsou83/compta.libremen.com/issues/13)
