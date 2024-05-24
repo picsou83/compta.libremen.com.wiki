@@ -6,6 +6,7 @@
 * Documents => Affichage de la catégorie du document au lieu de 'Tous les documents' et ajout des boutons suivant/précédent pour visualiser rapidement les documents de la catégorie.
 * Documents => Correction de l'affichage des totaux pour prendre en compte les chiffres après la virgule. [(issues/14)](https://github.com/picsou83/compta.libremen.com/issues/14)
 * Notes frais => Correction d'une erreur lors de la génération d'une note de frais quand un document de dépense est manquant. [(issues/13)](https://github.com/picsou83/compta.libremen.com/issues/13)
+* Notes frais => Modification de la contrainte tblndf_id_client_fiscal_year_piece_compte_fkey avec ON UPDATE CASCADE pour renommer les documents attachés à une note de frais
 * Javascript => Ajout dans format_date et verifdt d'un raccourci de date (010422 pour 01/04/2022) et ajout de zéros pour les jours et les mois inférieurs à 10.
 * Divers => Remplacer dans le code les `onkeypress` par `oninput` pour permettre l'affichage des boutons de validation avec certaines touches du clavier (telles que la touche de retour arrière).
 * Bilan => Formatage des numéros de compte inférieurs à 6 chiffres pour garantir que les options de calcul des formules (N° mini & N° maxi) soient correctement prises en compte.[(issues/14)](https://github.com/picsou83/compta.libremen.com/issues/14)
