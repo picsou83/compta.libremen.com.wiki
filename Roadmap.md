@@ -33,11 +33,12 @@
 ## v1.109
 
 * Bilan => Ajout d'un module d'options pour gérer les formules de calcul des formulaires.
+[(issues/5)](https://github.com/picsou83/compta.libremen.com/issues/5)
+[(issues/8)](https://github.com/picsou83/compta.libremen.com/issues/8)
 > * Modification des formules de calcul des formulaires (alignées sur celles du logiciel de comptabilité Oxygène).
 > * Ajout de la table tblbilan
 > * Ajout de la table tblbilan_detail
-[(issues/5)](https://github.com/picsou83/compta.libremen.com/issues/5)
-[(issues/8)](https://github.com/picsou83/compta.libremen.com/issues/8)
+
 * Documents => Ajout de la gestion des tags.
 > * Ajout de la table tbldocuments_tags
 > * Modification des fonctions de filtrage
