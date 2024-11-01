@@ -3,10 +3,9 @@
 
 ## v1.111
 * Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour filtre sur les écritures récurrentes.
-* Paramètres => Email => Ajout de la Configuration des règles automatiques et du formulaire d'envoi d'email.
-> * Ajout de la table tblmodel_template
+* Paramètres => Email => Ajout de la Configuration des règles automatiques et du formulaire d'envoi d'email et ajout de la table tblmodel_template.
 * Comptes => Modification Grand Livre V1 (saut de colonne si le libellé d'écriture est manquant) + ajout du filtrage pointé/non pointé, lettré/non lettré et correction de l'affichage du bouton de validation suite à la modification du taux de TVA [(issues/18)](https://github.com/picsou83/compta.libremen.com/issues/18)
-* Documents => Plusieurs modifications : 
+* Documents => 
 > * Affichage de la catégorie du document au lieu de 'Tous les documents' et ajout des boutons suivant/précédent pour visualiser rapidement les documents de la catégorie.
 > * Correction de l'affichage des totaux pour prendre en compte les chiffres après la virgule. [(issues/14)](https://github.com/picsou83/compta.libremen.com/issues/14).
 > * Ajout d'une sécurité pour empêcher la suppression de documents référencés dans une écriture, une note de frais ou un TAG, avec affichage des références correspondantes.
