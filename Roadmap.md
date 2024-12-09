@@ -3,8 +3,10 @@
 
 ## v1.111 (current version)
 * Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour filtre sur les écritures récurrentes.
+* Menu => Ajout de dates importantes en comptabilité + installation paquet libjson-perl
 * Paramètres => Email => Ajout de la Configuration des règles automatiques et du formulaire d'envoi d'email et ajout de la table tblmodel_template.
 * Comptes => Modification Grand Livre V1 (saut de colonne si le libellé d'écriture est manquant) + ajout du filtrage pointé/non pointé, lettré/non lettré et correction de l'affichage du bouton de validation suite à la modification du taux de TVA [(issues/18)](https://github.com/picsou83/compta.libremen.com/issues/18)
+* Comptes => Modification du code d'importation des comptes, ajout du taux de TVA et traitement des erreurs lors de l'importation d'un même compte plusieurs fois.
 * Documents => 
 > * Affichage de la catégorie du document au lieu de 'Tous les documents' et ajout des boutons suivant/précédent pour visualiser rapidement les documents de la catégorie.
 > * Correction de l'affichage des totaux pour prendre en compte les chiffres après la virgule. [(issues/14)](https://github.com/picsou83/compta.libremen.com/issues/14).
@@ -13,15 +15,24 @@
 > * Ajout du menu Email pour l'envoi d'email avec en pièce jointe le document (table docsentry).
 > * Ajout du menu Historique pour la gestion de l'historique des documents (table docsentry).
 > * Ajout de la table tbldocuments_historique et Suppression de la table tblemail_modele.
+> * Ajout du solde du compte si un compte est renseigné.
 * Notes frais => Correction d'une erreur lors de la génération d'une note de frais quand un document de dépense est manquant. [(issues/13)](https://github.com/picsou83/compta.libremen.com/issues/13)
 * Notes frais => Modification de la contrainte tblndf_id_client_fiscal_year_piece_compte_fkey avec ON UPDATE CASCADE pour renommer les documents attachés à une note de frais
 * Javascript => Ajout dans format_date et verifdt d'un raccourci de date (010422 pour 01/04/2022) et ajout de zéros pour les jours et les mois inférieurs à 10.
 * Javascript => Modification du code concernant la vérification de l'erreur "bad fiscal year" (entry_helper.pm => stage)
+* JavaScript => Modification de `java_calcul_piece` pour utilisser `encodeURIComponent` (problème d'espace)
 * Divers => Remplacer dans le code les `onkeypress` par `oninput` pour permettre l'affichage des boutons de validation avec certaines touches du clavier (telles que la touche de retour arrière).
 * Divers => Correction de l'affichage de l'icône d'un document dans le Bilan , Journal et module Analyse, en prenant en compte les extensions de fichier (docx|odt|pdf|jpg) en majuscules.
 * Divers => Suppressions des tables tbltva_periode et tbltva_option.
+* Saisie facile => Ajout de la saisie rapide d'une tâche comptable incluant la gestion des dépôts de garantie, le transfert de clients douteux, les dépréciations et reprises sur créances, les créances irrécouvrables, ainsi que le calcul et la provision des impôts.
 * Bilan => Formatage des numéros de compte inférieurs à 6 chiffres pour garantir que les options de calcul des formules (N° mini & N° maxi) soient correctement prises en compte.[(issues/14)](https://github.com/picsou83/compta.libremen.com/issues/14).
+* Bilan => Ajout de la détection des doublons de pièces, 41* créditeur ?, 40* débiteur ? , sans 'doc1', exclusion des pièces dont la date (date du document) n'appartient pas à l'exercice 2024 pour les documents cochés en mode multi.
 * Gestion immobilière => Ajout du menu Email pour l'envoi d'email.
+* Documentation => MAJ
+* Gestion des PDF : insertion, suppression, déplacement, rotation des pages, et transformation d'une image en PDF.
+* Dockerfile : Modification du module Perl ImagePNG.pm avec sed pour corriger l'erreur d'importation d'image et le message d'erreur lors de la manipulation d'image.
+* Forcer le rafraîchissement de l'iframe suite à la modification du document.
+
 
 ## v1.110
 * Comptes => Correction orthographique sur l'export PDF du Grand Livre V2
