@@ -1,7 +1,7 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
 
-## v1.111
+## v1.111 (current version)
 * Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour filtre sur les écritures récurrentes.
 * Paramètres => Email => Ajout de la Configuration des règles automatiques et du formulaire d'envoi d'email et ajout de la table tblmodel_template.
 * Comptes => Modification Grand Livre V1 (saut de colonne si le libellé d'écriture est manquant) + ajout du filtrage pointé/non pointé, lettré/non lettré et correction de l'affichage du bouton de validation suite à la modification du taux de TVA [(issues/18)](https://github.com/picsou83/compta.libremen.com/issues/18)
@@ -23,7 +23,7 @@
 * Bilan => Formatage des numéros de compte inférieurs à 6 chiffres pour garantir que les options de calcul des formules (N° mini & N° maxi) soient correctement prises en compte.[(issues/14)](https://github.com/picsou83/compta.libremen.com/issues/14).
 * Gestion immobilière => Ajout du menu Email pour l'envoi d'email.
 
-## v1.110 (current version)
+## v1.110
 * Comptes => Correction orthographique sur l'export PDF du Grand Livre V2
 * Paramètres => Email => Ajout de la configuration des paramètres SMTP.
 > * Ajout de la table tblsmtp
