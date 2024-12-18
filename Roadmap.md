@@ -1,5 +1,8 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
+## v1.112
+* Notes frais => MAJ barèmes kilométriques 2024
+
 ## v1.111 (current version)
 * Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour filtre sur les écritures récurrentes.
 * Menu => Ajout de dates importantes en comptabilité et installation du paquet libjson-perl.
