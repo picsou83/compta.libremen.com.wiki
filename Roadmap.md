@@ -2,6 +2,8 @@
 
 ## v1.112
 * Notes frais => MAJ barèmes kilométriques 2024
+* Saisie facile => Suppression automatique des espaces dans les montants pour les milliers afin d'éviter l'erreur "montant invalide".
+* Saisie facile => Ajout des comptes 44 dans la liste des fournisseurs.
 
 ## v1.111 (current version)
 * Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour filtre sur les écritures récurrentes.
