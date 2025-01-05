@@ -11,7 +11,7 @@ Nous allons supprimer la machine Compta et installer la nouvelle image WSL conte
 * [http://localhost/base/parametres?sauvegarde](http://localhost/base/parametres?sauvegarde)
 
 ## 2) Télécharger la dernière version disponible
-[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.109/compta-libremen-WSL.tar.gz)
+[Image WSL](https://github.com/picsou83/compta.libremen.com/releases/download/v1.111/compta-libremen-WSL.tar.gz)
 
 ## 3) Supprimer l'image Compta
 ```
