@@ -1,10 +1,16 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.112
+## v1.112 (current version)
 * Notes frais => MAJ barèmes kilométriques 2024
 * Saisie facile => Suppression automatique des espaces dans les montants pour les milliers afin d'éviter l'erreur "montant invalide".
 * Saisie facile => Ajout des comptes 44 dans la liste des fournisseurs.
-* Email => Modification de l'encodage et de l'en-tête pour un affichage correct des emails dans les clients de messagerie
+* Email => Modification de l'encodage et des en-têtes pour un affichage correct des emails dans les clients de messagerie.
+* Notes frais => Ajout d'une vérification lors de la comptabilisation pour s'assurer que le journal a bien été sélectionné.
+* Documents => Vérification lors du login que les répertoires existent pour l'exercice en cours.
+* Entry => Ajout de plusieurs sécurités pour empêcher la suppression d'une entrée si la mise à jour est incorrecte ou manquante.
+[(issues/11)](https://github.com/picsou83/compta.libremen.com/issues/11)
+* Routines => Mise à jour de la routine record_staging pour s'assurer que token_id existe dans tbljournal_staging avant suppression.
+[(issues/11)](https://github.com/picsou83/compta.libremen.com/issues/11)
 
 ## v1.111 (current version)
 * Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour filtre sur les écritures récurrentes.
