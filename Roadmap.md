@@ -12,7 +12,7 @@
 * Routines => Mise à jour de la routine record_staging pour s'assurer que token_id existe dans tbljournal_staging avant suppression.
 [(issues/11)](https://github.com/picsou83/compta.libremen.com/issues/11)
 
-## v1.111 (current version)
+## v1.111
 * Menu => Module de recherche => ajout d'un bouton pour permettre d'extourner n'importe quelle écriture et ajout d'une case à cocher pour filtre sur les écritures récurrentes.
 * Menu => Ajout de dates importantes en comptabilité et installation du paquet libjson-perl.
 * Paramètres => Email => Ajout de la Configuration des règles automatiques et du formulaire d'envoi d'email et ajout de la table tblmodel_template.
