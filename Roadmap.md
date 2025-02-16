@@ -7,6 +7,7 @@
 * Email => Modification de l'encodage et des en-têtes pour un affichage correct des emails dans les clients de messagerie.
 * Notes frais => Ajout d'une vérification lors de la comptabilisation pour s'assurer que le journal a bien été sélectionné.
 * Documents => Vérification lors du login que les répertoires existent pour l'exercice en cours.
+* Entry => Suppression du nettoyage automatique de la table tbljournal_staging lors d'un changement d'exercice (désormais effectué uniquement lors du login).
 * Entry => Ajout de plusieurs sécurités pour empêcher la suppression d'une entrée si la mise à jour est incorrecte ou manquante.
 [(issues/11)](https://github.com/picsou83/compta.libremen.com/issues/11)
 * Routines => Mise à jour de la routine record_staging pour s'assurer que token_id existe dans tbljournal_staging avant suppression.
