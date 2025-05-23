@@ -8,7 +8,7 @@
 
 Launch resources => Create a VM instance
 
-Sous Image and shape => Sélectionner Redhat 9
+Sous Image and shape => Sélectionner Rocky Linux 9 (Community Edition) - Provided by CIQ (x86_64)
 
 Sous Networking => Cocher Create new virtual cloud network et Create new public subnet
 
