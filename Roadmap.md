@@ -1,10 +1,10 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.113
+## v1.113 (current version)
 * Routines => Ajout de SELECT DISTINCT dans get_token_ids pour éviter les messages d'erreur inutiles lors des traitements multiples (écritures récurrentes, OCR et CSV).
 * Corrections W3C - Markup Validation Service
 
-## v1.112 (current version)
+## v1.112
 * Notes frais => MAJ barèmes kilométriques 2024
 * Saisie facile => Suppression automatique des espaces dans les montants pour les milliers afin d'éviter l'erreur "montant invalide".
 * Saisie facile => Ajout des comptes 44 dans la liste des fournisseurs.
