@@ -2,6 +2,7 @@
 
 ## v1.113
 * Routines => Ajout de SELECT DISTINCT dans get_token_ids pour éviter les messages d'erreur inutiles lors des traitements multiples (écritures récurrentes, OCR et CSV).
+* Corrections W3C - Markup Validation Service
 
 ## v1.112 (current version)
 * Notes frais => MAJ barèmes kilométriques 2024
