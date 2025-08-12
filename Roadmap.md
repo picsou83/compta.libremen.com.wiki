@@ -1,5 +1,10 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
+## v1.114 
+* entry_helper => Modification de la vérification des dates pour autoriser les exercices décalés.
+[(issues/26)](https://github.com/picsou83/compta.libremen.com/issues/26)
+* Importation => Ajout d’une sécurité lors de l’importation d’écritures : lorsque la suppression des écritures non validées est cochée, la suppression est désormais limitée à la société en cours et non à toutes les sociétés.
+
 ## v1.113 (current version)
 * Routines => Ajout de SELECT DISTINCT dans get_token_ids pour éviter les messages d'erreur inutiles lors des traitements multiples (écritures récurrentes, OCR et CSV).
 * Corrections W3C - Markup Validation Service
