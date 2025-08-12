@@ -3,7 +3,7 @@
 ## v1.114 
 * entry_helper => Modification de la vérification des dates pour autoriser les exercices décalés.
 [(issues/26)](https://github.com/picsou83/compta.libremen.com/issues/26)
-* Importation => Ajout d’une sécurité lors de l’importation d’écritures : lorsque la suppression des écritures non validées est cochée, la suppression est désormais limitée à la société en cours et non à toutes les sociétés.
+* Importation => Ajout d’une sécurité lors de l’importation des écritures : lorsque "Supprimer les données non validées de l'exercice" est cochée, la suppression est désormais limitée à la société en cours et l'exercice en cours.
 
 ## v1.113 (current version)
 * Routines => Ajout de SELECT DISTINCT dans get_token_ids pour éviter les messages d'erreur inutiles lors des traitements multiples (écritures récurrentes, OCR et CSV).
