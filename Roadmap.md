@@ -1,12 +1,14 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.114 
+## v1.114 (current version)
+* Dockerfile => Ajout timezone configuration
+[(issues/28)](https://github.com/picsou83/compta.libremen.com/issues/28)
 * entry_helper => Modification de la vérification des dates pour autoriser les exercices décalés.
 [(issues/26)](https://github.com/picsou83/compta.libremen.com/issues/26)
 * OCR => MAJ de la prise en charge des relevés du Crédit Agricole
 * Importation => Ajout d’une sécurité lors de l’importation des écritures : lorsque "Supprimer les données non validées de l'exercice" est cochée, la suppression est désormais limitée à la société en cours et l'exercice en cours.
 
-## v1.113 (current version)
+## v1.113
 * Routines => Ajout de SELECT DISTINCT dans get_token_ids pour éviter les messages d'erreur inutiles lors des traitements multiples (écritures récurrentes, OCR et CSV).
 * Corrections W3C - Markup Validation Service
 
