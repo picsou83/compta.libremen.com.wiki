@@ -1,7 +1,32 @@
 [![image](https://user-images.githubusercontent.com/34648108/193319599-13bd4494-665b-42d7-8dac-51c52e641162.png)](https://github.com/picsou83/compta.libremen.com/wiki)
 
-## v1.115 
-* Immobilisations => Ajout du module immobilisations avec gestion des emprunts et gestion des immobilisations (table tblemprunts, tblemprunts_echeances)
+## v1.115
+- Immobilisations & Emprunts => Ajout du module complet de gestion des emprunts (échéanciers, événements : remboursement anticipé, report, modulation, taux, renégociation) et de gestion des immobilisations et amortissements (linéaire, dégressif, non amortissable, comptabilisation automatique).
+> * Ajout des tables `tblemprunts`, `tblemprunts_echeances`, `tblemprunts_evenements`, `tblimmobilisations`, `tblimmobilisations_amortissements`
+- Comptabilité analytique => Ajout d'un module complet de comptabilité analytique par section / établissement (activable par société dans Paramètres => Sociétés)
+> * Gestion des sections analytiques avec reconduction depuis l'exercice N-1 (`tblanalytics`)
+> * Colonne Analytique avec autocomplétion dans la saisie d'écritures (`entry.pm`)
+> * Balance Analytique avec export CSV, Grand Livre Analytique V1 et Grand Livre Analytique V2 (`analytique.pm`)
+> * Mise à jour de `record_staging`, ajout du trigger `check_libelle_section_is_a_match` et de la fonction `calcul_balance_analytique`
+- Comptes => Ajout du module **Lettrage automatique** (`compte_lettrage_auto.pm`) :
+> * Mode prévisualisation avec sélection des groupes par case à cocher avant validation
+> * Appariement chronologique par paires (1 débit ↔ 1 crédit), filtrage par préfixe de compte et date limite
+> * Annulation en 1 clic et outil de vérification / délettrage rapide des lettrages déséquilibrés
+- Comptes => Automatisation => Ajout de la génération automatique d'écritures périodiques (`tblauto`).
+- Menu & Suivi => Ajout d'outils de pilotage et de productivité :
+> * Mémo d'échéances personnalisable (`tblmemo`)
+> * Check-lists périodiques et de clôture (`tblchecklist`)
+> * Notes libres par société ou par exercice (`tblnotes`)
+> * Scénarios personnalisés pour la Saisie Rapide (`tblsaisie_scenario`)
+- Import / Export =>
+> * Ajout de l'importation de relevés CTO Saxo Bank (XLSX) avec prévisualisation (`ImportCTO.pm`)
+> * Ajout de l'exportation et importation complète d'une société en archive `.tar.gz` (`ExportSociete.pm`)
+- Clôture & Sécurité =>
+> * Ajout de la déclôture d'exercice en mode Administrateur et blocage de la clôture sur un exercice vide
+> * Verrouillage complet en lecture seule (masquage des menus/boutons d'édition + garde-fous serveur `bloquer_exercice_clos`) sur l'ensemble des modules lorsqu'un exercice est clôturé (Comptes, Journaux, Analytique, Bilan, Immobilisations/Emprunts, Gestion immobilière, Notes de frais, Import CTO, Lettrage auto, Intérêts CCA)
+> * Sécurisation SQL des écritures validées via le trigger `check_entry_is_archived` (autorisant le lettrage/pointage et la déclôture Admin tout en bloquant toute altération comptable)
+> * Optimisation PostgreSQL : ajout de 3 index sur `tbljournal` (date, section analytique, lettrage)
+- Documentation => Mise à jour et correction concernant la génération automatique des numéros de pièce
 
 ## v1.114 (current version)
 * Dockerfile => Ajout timezone configuration
